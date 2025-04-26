@@ -1,0 +1,115 @@
+.login-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    padding: 2rem;
+  
+    .login-card {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+      padding: 2.5rem;
+      width: 100%;
+      max-width: 420px;
+      transition: all 0.3s ease;
+  
+      &:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+      }
+  
+      h2 {
+        color: #2c3e50;
+        text-align: center;
+        margin-bottom: 1.8rem;
+        font-size: 1.8rem;
+      }
+  
+      .error-message {
+        background-color: #ffebee;
+        color: #c62828;
+        padding: 0.8rem;
+        border-radius: 6px;
+        margin-bottom: 1.5rem;
+        text-align: center;
+        border-left: 4px solid #c62828;
+      }
+  
+      .form-group {
+        margin-bottom: 1.5rem;
+  
+        label {
+          display: block;
+          margin-bottom: 0.5rem;
+          color: #4a5568;
+          font-weight: 500;
+        }
+  
+        input {
+          width: 100%;
+          padding: 0.8rem 1rem;
+          border: 1px solid #e2e8f0;
+          border-radius: 6px;
+          font-size: 1rem;
+          transition: all 0.3s ease;
+  
+          &:focus {
+            outline: none;
+            border-color: #4299e1;
+            box-shadow: 0 0 0 3px rgba(66, 153, 225, 0.2);
+          }
+        }
+      }
+  
+      .submit-btn {
+        width: 100%;
+        background-color: #4299e1;
+        color: white;
+        border: none;
+        padding: 0.9rem;
+        border-radius: 6px;
+        font-size: 1rem;
+        font-weight: 600;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        margin-top: 0.5rem;
+  
+        &:hover {
+          background-color: #3182ce;
+        }
+  
+        &:disabled {
+          background-color: #a0aec0;
+          cursor: not-allowed;
+        }
+      }
+  
+      .auth-link {
+        text-align: center;
+        margin-top: 1.5rem;
+        color: #4a5568;
+  
+        a {
+          color: #4299e1;
+          text-decoration: none;
+          font-weight: 500;
+  
+          &:hover {
+            text-decoration: underline;
+          }
+        }
+      }
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .login-page {
+      padding: 1rem;
+  
+      .login-card {
+        padding: 1.5rem;
+      }
+    }
+  }
